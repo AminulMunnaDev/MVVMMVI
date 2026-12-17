@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.example.mvvm_mvi" />
+                  <option name="mobileSdkAppId" value="1:90011302822:android:2367ef77ff7246906ead67" />
+                  <option name="projectId" value="mvvm-mvi-47b5e" />
+                  <option name="projectNumber" value="90011302822" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
